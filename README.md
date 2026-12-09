@@ -12,6 +12,7 @@ Here is a description (in chronological order) which folder (project) does what 
 - **[gym_envs/](gym_envs/)**: Collection of custom Gymnasium environments. All custom gym envs we build go here, and we would use these to train RL.
 - **[line_follower_v0/](line_follower_v0/)**: Using the custom env at [gym_envs/line_follower_v0](gym_envs/line_follower_v0). We train another DQN model. This is the second DQN model we trained.
 - **[line_follower_v1/](line_follower_v1/)**: Using the custom env at [gym_envs/line_follower_v1](gym_envs/line_follower_v1). But this time, the actoion space was cotinuous, so we needed to learn actor-critic algorithm for this and using that instead of DQN.
+- **[line_follower_v2/](line_follower_v2/)**: Continuous wheel speeds again, this time asking what the car needs to get through a sharp corner. A short fading memory fixes it. After that I took sensors away, down to a single dot.
 
 ## Plans
 
@@ -19,6 +20,7 @@ Here is a description (in chronological order) which folder (project) does what 
 - [x] mountain_car
 - [x] line_follower_v0
 - [x] line_follower_v1
+- [x] line_follower_v2
 - [ ] badminton
 - [ ] flappy birds
 - [ ] fleet battle

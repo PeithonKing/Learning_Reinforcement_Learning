@@ -1,0 +1,6 @@
+numpy
+torch
+pillow
+matplotlib
+gymnasium
+pygame-ce
