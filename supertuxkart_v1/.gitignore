@@ -1,0 +1,6 @@
+__pycache__/
+runs/
+shots/
+results/
+weights/
+*.pt

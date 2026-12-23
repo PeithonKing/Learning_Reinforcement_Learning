@@ -14,6 +14,9 @@ Here is a description (in chronological order) which folder (project) does what 
 - **[line_follower_v1/](line_follower_v1/)**: Using the custom env at [gym_envs/line_follower_v1](gym_envs/line_follower_v1). But this time, the actoion space was cotinuous, so we needed to learn actor-critic algorithm for this and using that instead of DQN.
 - **[line_follower_v2/](line_follower_v2/)**: Continuous wheel speeds again, this time asking what the car needs to get through a sharp corner. A short fading memory fixes it. After that I took sensors away, down to a single dot.
 
+- **[supertuxkart_v0/](supertuxkart_v0/)**: Using the custom env at [gym_envs/supertuxkart_v0](gym_envs/supertuxkart_v0). A Soft Actor-Critic with continuous steering and discrete buttons that races SuperTuxKart's built-in AI. This one needs a GPU.
+- **[supertuxkart_v1/](supertuxkart_v1/)**: My own SAC driver in SuperTuxKart against the strongest game AI, plus a small model that decides when to fire. Six tracks, with the numbers.
+
 ## Plans
 
 - [x] snake ladder
@@ -25,6 +28,7 @@ Here is a description (in chronological order) which folder (project) does what 
 - [ ] flappy birds
 - [ ] fleet battle
 - [ ] minesweeper
+- [x] supertuxkart (from state numbers)
 
 ## Installation
 
